@@ -30731,6 +30731,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: PressurePlate
       objectReference: {fileID: 0}
+    - target: {fileID: 4171327531645217539, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
+      propertyPath: _requiresEither
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4171327531645217539, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
+      propertyPath: _requiresPlayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4171327531645217539, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
+      propertyPath: _requiresMonster
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8151779977920928432, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5
