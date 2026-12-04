@@ -13,8 +13,10 @@ public class PressurePlate : MonoBehaviour
     [SerializeField] private float _checkYOffset = 0.15f;
     [SerializeField] private bool _requiresPlayer;
     [SerializeField] private bool _requiresMonster;
+    [SerializeField, ShowIf("_requiresBoth")] private bool _requiresEither;
     [SerializeField, ReadOnly] private bool _isPlayerAbove;
     [SerializeField, ReadOnly] private bool _isMonsterAbove;
+    private bool _requiresBoth => _requiresPlayer && _requiresMonster;
     
     [Header("Pressed State")]
     [SerializeField] private float _pressedYHeight = 0.05f;
@@ -109,10 +111,18 @@ public class PressurePlate : MonoBehaviour
 
     private void CheckRequirements()
     {
-        bool requirementsMet = 
-            (_requiresPlayer || _requiresMonster) && // At least one of the requirements must be turned on
-            (!_requiresPlayer || _isPlayerAbove) &&
-            (!_requiresMonster || _isMonsterAbove);
+        bool requirementsMet = false;
+        if (_requiresEither)
+        {
+            requirementsMet = _isPlayerAbove || _isMonsterAbove;
+        }
+        else
+        {
+            requirementsMet = 
+                (_requiresPlayer || _requiresMonster) && // At least one of the requirements must be turned on
+              (!_requiresPlayer || _isPlayerAbove) &&
+              (!_requiresMonster || _isMonsterAbove);
+        }
 
         if (_hasReportedRequirements && requirementsMet == _lastRequirementsMet)
             return;
