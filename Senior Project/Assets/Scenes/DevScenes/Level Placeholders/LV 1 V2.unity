@@ -13596,11 +13596,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae68d81b5866dbb4aaa3b700969ebcbe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bell
-  _useCount: 2
-  _useDelay: 5
-  _canUse: 1
-  _stateMachine: {fileID: 1915017122}
-  _onMonsterCalmState: {fileID: 1852471628}
+  OnBellTrigger:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &727115532
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37759,17 +37757,6 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
---- !u!114 &1852471628 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 810000000000000192, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
-  m_PrefabInstance: {fileID: 1717897454}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4aedfdb381c7411386a737bfe8fa05c3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TransitionState
 --- !u!1 &1855245713
 GameObject:
   m_ObjectHideFlags: 0
@@ -38684,17 +38671,6 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
---- !u!114 &1915017122 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 810000000000000202, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
-  m_PrefabInstance: {fileID: 1717897454}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b82804945ec142a6a7b47ffcb7c21015, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StateMachine
 --- !u!43 &1929614579
 Mesh:
   m_ObjectHideFlags: 0
