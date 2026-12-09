@@ -31563,7 +31563,7 @@ PrefabInstance:
     - target: {fileID: 6428110871215629178, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1824250440298507193, guid: 04ab70c4befb3d6448df797877d950d7, type: 3}
+      objectReference: {fileID: 8085793463698347566, guid: f570f05d0f3e57c42bd883beec539a26, type: 3}
     - target: {fileID: 6985554679128626822, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: _interactor
       value: 
