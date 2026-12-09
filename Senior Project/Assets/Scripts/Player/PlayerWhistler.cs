@@ -15,7 +15,7 @@ public class PlayerWhistler : MonoBehaviour
 
     private void Awake()
     {
-        _cooldownTimer = _whistleCooldown;
+        _cooldownTimer = 0;
     }
 
     private void OnEnable()
@@ -31,14 +31,16 @@ public class PlayerWhistler : MonoBehaviour
 
     private void Update()
     {
-        if (_cooldownTimer < _whistleCooldown)
-            _cooldownTimer += Time.deltaTime;
+        if (_cooldownTimer > 0f)
+            _cooldownTimer = Mathf.Max(0f, _cooldownTimer - Time.deltaTime);
     }
 
     private void OnWhistlePerformed(UnityEngine.InputSystem.InputAction.CallbackContext context)
     {
-        if (_cooldownTimer < _whistleCooldown)
-            return;
+        if (_cooldownTimer > 0f)
+            return; // still cooling down
+
+        _cooldownTimer = _whistleCooldown; // start the cooldown on press
 
         _soundListener.FireEvent(new SoundData()
         {
