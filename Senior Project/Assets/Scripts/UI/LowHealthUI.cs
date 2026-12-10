@@ -18,7 +18,7 @@ public class LowHealthUI : MonoBehaviour
 
     void Start()
     {
-        currentHP = _health.CurrentHealth;
+        currentHP = _health.CurrentHealth; 
     }
 
     void HandleHealthChanged(int prev, int curr)
