@@ -53,6 +53,7 @@ MonoBehaviour:
   _checkYOffset: 0.25
   _requiresPlayer: 0
   _requiresMonster: 1
+  _requiresEither: 0
   _isPlayerAbove: 0
   _isMonsterAbove: 0
   _pressedYHeight: 0.05
