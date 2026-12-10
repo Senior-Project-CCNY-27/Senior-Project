@@ -189,7 +189,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lever
   _isOpen: 0
-  _isLocked: 0
+  _needPressurePlate: 0
+  _pressurePlate: {fileID: 0}
+  _doorOpener: {fileID: 0}
   _animationDuration: 0.5
   _animationEase: 10
   _leverRotator: {fileID: 4963798338612915566}

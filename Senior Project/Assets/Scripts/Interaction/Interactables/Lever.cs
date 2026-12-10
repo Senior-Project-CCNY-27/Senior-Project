@@ -11,7 +11,7 @@ public class Lever : MonoBehaviour
     [SerializeField] private DoorOpener _doorOpener;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the lever rotates.
     [SerializeField] private Ease _animationEase = Ease.Linear; // Controls how quickly the lever rotates.
-    [SerializeField, Required] private Transform _leverRotator; // Transform responsible for rotating the lever.
+    [SerializeField] private Transform _leverRotator; // Transform responsible for rotating the lever.
 
     [Header("Lever Rotation Angles")]
     [SerializeField] private Vector3 _closedRotation = new Vector3(-60, 0, 0); // Lever rotation when closed.
@@ -19,7 +19,7 @@ public class Lever : MonoBehaviour
     private Vector3 _startLeverRotation;
 
     [Header("Door Rotation Angles")]
-    [SerializeField, Required] private Transform _doorRotator;
+    [SerializeField] private Transform _doorRotator;
     [SerializeField] private Vector3 _closedDoorRotation = new Vector3(0, 0, 0); // Door rotation when closed.
     [SerializeField] private Vector3 _openDoorRotation = new Vector3(0, -90, 0);   // Door rotation when open.
     private Vector3 _startDoorRotation;
@@ -68,10 +68,13 @@ public class Lever : MonoBehaviour
         // Toggle the door to open.
         _isOpen = true;
         
-        _doorOpener.Unlock();
-        
+        if (_needPressurePlate)
+        {
+           _doorOpener.Unlock(); 
+           AnimateDoor();
+        }        
         AnimateLever();
-        AnimateDoor();
+        
     }
     
 
