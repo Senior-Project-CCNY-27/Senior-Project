@@ -171,6 +171,16 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""initialStateCheck"": false,
                     ""priority"": 0
+                },
+                {
+                    ""name"": ""ToggleStay"",
+                    ""type"": ""Button"",
+                    ""id"": ""8ae9003c-92cb-4a3c-8e9e-096f3aea5c26"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
                 }
             ],
             ""bindings"": [
@@ -446,6 +456,17 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""processors"": """",
                     ""groups"": "";Gamepad"",
                     ""action"": ""Whistle"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""967f5e9c-a10f-4d91-b6e2-ef4d01115b0c"",
+                    ""path"": ""<Keyboard>/t"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": "";Gamepad"",
+                    ""action"": ""ToggleStay"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -1083,6 +1104,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         m_Player_Sprint = m_Player.FindAction("Sprint", throwIfNotFound: true);
         m_Player_Use = m_Player.FindAction("Use", throwIfNotFound: true);
         m_Player_Whistle = m_Player.FindAction("Whistle", throwIfNotFound: true);
+        m_Player_ToggleStay = m_Player.FindAction("ToggleStay", throwIfNotFound: true);
         // UI
         m_UI = asset.FindActionMap("UI", throwIfNotFound: true);
         m_UI_Navigate = m_UI.FindAction("Navigate", throwIfNotFound: true);
@@ -1185,6 +1207,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Sprint;
     private readonly InputAction m_Player_Use;
     private readonly InputAction m_Player_Whistle;
+    private readonly InputAction m_Player_ToggleStay;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player".
     /// </summary>
@@ -1228,6 +1251,10 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Player/Whistle".
         /// </summary>
         public InputAction @Whistle => m_Wrapper.m_Player_Whistle;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/ToggleStay".
+        /// </summary>
+        public InputAction @ToggleStay => m_Wrapper.m_Player_ToggleStay;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -1278,6 +1305,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Whistle.started += instance.OnWhistle;
             @Whistle.performed += instance.OnWhistle;
             @Whistle.canceled += instance.OnWhistle;
+            @ToggleStay.started += instance.OnToggleStay;
+            @ToggleStay.performed += instance.OnToggleStay;
+            @ToggleStay.canceled += instance.OnToggleStay;
         }
 
         /// <summary>
@@ -1313,6 +1343,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @Whistle.started -= instance.OnWhistle;
             @Whistle.performed -= instance.OnWhistle;
             @Whistle.canceled -= instance.OnWhistle;
+            @ToggleStay.started -= instance.OnToggleStay;
+            @ToggleStay.performed -= instance.OnToggleStay;
+            @ToggleStay.canceled -= instance.OnToggleStay;
         }
 
         /// <summary>
@@ -1680,6 +1713,13 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnWhistle(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "ToggleStay" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnToggleStay(InputAction.CallbackContext context);
     }
     /// <summary>
     /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "UI" which allows adding and removing callbacks.

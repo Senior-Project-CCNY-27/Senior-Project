@@ -5,6 +5,7 @@ using UnityEngine;
 public class StateMachine : MonoBehaviour
 {
     [SerializeField, Required] private State _initialState;
+    public State InitialState => _initialState;
     [SerializeField] private bool _autoTick = true;
     
     [ShowInInspector, ReadOnly] public State CurrentState { get; private set; }

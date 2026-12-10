@@ -16,6 +16,8 @@ public class PressurePlate : MonoBehaviour
     [SerializeField, ShowIf("_requiresBoth")] private bool _requiresEither;
     [SerializeField, ReadOnly] private bool _isPlayerAbove;
     [SerializeField, ReadOnly] private bool _isMonsterAbove;
+    public bool IsMonsterAbove => _isMonsterAbove;
+    public bool IsPlayerAbove => _isPlayerAbove;
     private bool _requiresBoth => _requiresPlayer && _requiresMonster;
     
     [Header("Pressed State")]

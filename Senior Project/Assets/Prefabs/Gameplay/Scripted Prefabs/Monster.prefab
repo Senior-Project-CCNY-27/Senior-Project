@@ -34,6 +34,7 @@ Transform:
   - {fileID: 810000000000000031}
   - {fileID: 810000000000000041}
   - {fileID: 810000000000000051}
+  - {fileID: 7859827318134376786}
   m_Father: {fileID: 5947050458185536802}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &810000000000000002
@@ -117,6 +118,7 @@ Transform:
   - {fileID: 810000000000000081}
   - {fileID: 810000000000000091}
   - {fileID: 810000000000000261}
+  - {fileID: 7573842770908481171}
   m_Father: {fileID: 5947050458185536802}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &810000000000000012
@@ -1056,10 +1058,6 @@ MonoBehaviour:
   _damageEventName: {fileID: 11400000, guid: f10a69466912a6741b5b08b528341c5b, type: 2}
   _attackRadius: 2
   _mouthHitboxTransform: {fileID: 8989832198447431673}
-  _onHitShakeSettings:
-    Duration: 1
-    Intensity: 5
-    Speed: 5
   references:
     version: 2
     RefIds: []
@@ -2197,6 +2195,75 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &4720301363782012365
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7859827318134376786}
+  - component: {fileID: 284344819758024485}
+  m_Layer: 0
+  m_Name: MonsterStayState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7859827318134376786
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4720301363782012365}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 810000000000000001}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &284344819758024485
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4720301363782012365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89ae5ab3e18411dbfd508a6c4e16cd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterStates.MonsterStayState
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  _showGizmos: 0
+  <IsRunning>k__BackingField: 0
+  _monster: {fileID: 5118755737595468301}
+  _animationClip:
+    _FadeDuration: 0.25
+    _Speed: 1
+    _Events:
+      _NormalizedTimes: []
+      _Callbacks: []
+      _Names: []
+    _Clip: {fileID: 4097811536844401092, guid: 5505d12703e333b499d0c8ed300b5c01, type: 3}
+    _NormalizedStartTime: NaN
+  _rotateSpeed: 5
+  references:
+    version: 2
+    RefIds: []
 --- !u!1 &5674973594923332841
 GameObject:
   m_ObjectHideFlags: 0
@@ -2208,10 +2275,10 @@ GameObject:
   - component: {fileID: 5947050458185536802}
   - component: {fileID: 5118755737595468301}
   - component: {fileID: 810000000000000202}
+  - component: {fileID: 7660506946033425069}
   - component: {fileID: 810000000000000242}
   - component: {fileID: 293364263455553691}
   - component: {fileID: 6905549458166233107}
-  - component: {fileID: 7028321243438154744}
   - component: {fileID: 2832007763852150208}
   - component: {fileID: 5164342651361651785}
   - component: {fileID: 4990973764900267045}
@@ -2277,6 +2344,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StateMachine
   _initialState: {fileID: 810000000000000002}
   _autoTick: 1
+--- !u!114 &7660506946033425069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5674973594923332841}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6961c2725c97400793055a33d68d350a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterStayCommander
+  _stateMachine: {fileID: 810000000000000202}
+  _calmStayState: {fileID: 284344819758024485}
+  _agitatedStayState: {fileID: 971599694398258174}
 --- !u!114 &810000000000000242
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2321,26 +2403,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StateMachineGizmoController
   _enableGizmosWhenStateIsActive: 1
---- !u!114 &7028321243438154744
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5674973594923332841}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2c3e058787db40a6be8771a237f44d90, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterMeter
-  <Meters>k__BackingField:
-    _serializedList:
-    - Key: 0
-      Value: 0
-    - Key: 1
-      Value: 0
-    - Key: 2
-      Value: 0
 --- !u!114 &2832007763852150208
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2389,6 +2451,7 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+  _isDebugEnabled: 1
 --- !u!135 &5164342651361651785
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2514,6 +2577,75 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1479164432836177180}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &9067725207907786767
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573842770908481171}
+  - component: {fileID: 971599694398258174}
+  m_Layer: 0
+  m_Name: MonsterStayState
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573842770908481171
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9067725207907786767}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 810000000000000011}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &971599694398258174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9067725207907786767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a89ae5ab3e18411dbfd508a6c4e16cd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterStates.MonsterStayState
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects: []
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  _showGizmos: 0
+  <IsRunning>k__BackingField: 0
+  _monster: {fileID: 5118755737595468301}
+  _animationClip:
+    _FadeDuration: 0.25
+    _Speed: 1
+    _Events:
+      _NormalizedTimes: []
+      _Callbacks: []
+      _Names: []
+    _Clip: {fileID: 4097811536844401092, guid: 5505d12703e333b499d0c8ed300b5c01, type: 3}
+    _NormalizedStartTime: NaN
+  _rotateSpeed: 5
+  references:
+    version: 2
+    RefIds: []
 --- !u!1001 &6783574099857454460
 PrefabInstance:
   m_ObjectHideFlags: 0

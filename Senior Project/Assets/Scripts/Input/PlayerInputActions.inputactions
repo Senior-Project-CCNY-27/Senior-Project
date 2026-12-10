@@ -85,6 +85,16 @@
                     "interactions": "",
                     "initialStateCheck": false,
                     "priority": 0
+                },
+                {
+                    "name": "ToggleStay",
+                    "type": "Button",
+                    "id": "8ae9003c-92cb-4a3c-8e9e-096f3aea5c26",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
                 }
             ],
             "bindings": [
@@ -360,6 +370,17 @@
                     "processors": "",
                     "groups": ";Gamepad",
                     "action": "Whistle",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "967f5e9c-a10f-4d91-b6e2-ef4d01115b0c",
+                    "path": "<Keyboard>/t",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "ToggleStay",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
