@@ -6,10 +6,11 @@ public class Lever : MonoBehaviour
 {
     [Header("Lever Settings")]
     [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the lever starts open or closed.
-    [SerializeField] private bool _isLocked = false; // Determines whether the lever requires a key.
+    [SerializeField] private bool _needPressurePlate = false; // Determines whether the lever requires a pressure plate.
+    [SerializeField] private PressurePlate _pressurePlate;
+    [SerializeField] private DoorOpener _doorOpener;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the lever rotates.
     [SerializeField] private Ease _animationEase = Ease.Linear; // Controls how quickly the lever rotates.
-
     [SerializeField, Required] private Transform _leverRotator; // Transform responsible for rotating the lever.
 
     [Header("Lever Rotation Angles")]
@@ -27,6 +28,12 @@ public class Lever : MonoBehaviour
     {
         _startLeverRotation = _leverRotator.localEulerAngles;
         _startDoorRotation = _doorRotator.localEulerAngles;
+
+        // Only search the scene if you didn't drag the plate into the Inspector
+        if (_pressurePlate == null)
+        {
+            _pressurePlate = FindFirstObjectByType<PressurePlate>();
+        }
     }
 
     private void Start()
@@ -36,18 +43,32 @@ public class Lever : MonoBehaviour
 
     public bool CanInteract()
     {
-        // If the lever isn't locked, allow anyone to interact.
-        if (!_isLocked)
+        // If the lever doesnt need a pressure plate, allow anyone to interact.
+        if (!_needPressurePlate)
             return true;
+        // Ensure a pressure plate was found before checking it
+        if (_pressurePlate == null)
+            return false;
 
-        // If the lever is locked, interaction is not allowed.
-        return false;
+        if (_isOpen)
+            return false;
+        
+        // Check if Pressure plate is pressed.
+        return _pressurePlate.IsMonsterAbove || _pressurePlate.IsPlayerAbove == true;
     }
 
     public void ToggleLever()
     {
-        // Toggle the lever between open and closed.
-        _isOpen = !_isOpen;
+        // Prevent interaction if pressure plate is not pressed or used already.
+        if (!CanInteract())
+        {
+            return;
+        }
+        
+        // Toggle the door to open.
+        _isOpen = true;
+        
+        _doorOpener.Unlock();
         
         AnimateLever();
         AnimateDoor();

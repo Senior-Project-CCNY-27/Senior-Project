@@ -7,6 +7,7 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
     [Header("Door Settings")]
     [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the door starts open or closed.
     [SerializeField] private bool _isLocked = false; // Determines whether the door requires a key.
+    public bool IsLocked => _isLocked;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the door rotates.
     [SerializeField] private Ease _animationEase = Ease.Linear; // Controls how quickly the door rotates.
 
@@ -61,6 +62,11 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
         _isOpen = !_isOpen;
         
         AnimateDoor();
+    }
+
+    public void Unlock()
+    {
+        _isLocked = false;
     }
 
     private void AnimateDoor()
