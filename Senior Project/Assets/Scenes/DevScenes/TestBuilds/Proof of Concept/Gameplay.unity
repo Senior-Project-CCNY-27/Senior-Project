@@ -31544,10 +31544,6 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4443309455737836888, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5812273758624366071, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -31556,14 +31552,6 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 6428110871215629178, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6428110871215629178, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 8085793463698347566, guid: f570f05d0f3e57c42bd883beec539a26, type: 3}
     - target: {fileID: 6985554679128626822, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: _interactor
       value: 
@@ -31572,26 +31560,6 @@ PrefabInstance:
       propertyPath: _playerHealth
       value: 
       objectReference: {fileID: 4554190117332698802}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 6863415593413977766, guid: 72373efc6e2e38a4ebcbc6f2c814229c, type: 3}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Color.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Color.r
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7660527778741852620, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
