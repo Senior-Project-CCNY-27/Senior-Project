@@ -7,7 +7,7 @@ public class Lever : MonoBehaviour
     [Header("Lever Settings")]
     [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the lever starts open or closed.
     [SerializeField] private bool _needPressurePlate = false; // Determines whether the lever requires a pressure plate.
-    [SerializeField] private bool _isRealLever = false;
+    [SerializeField] private bool _isRealLever = false; // Determines if the lever is real or not 
     [SerializeField] private PressurePlate _pressurePlate;
     [SerializeField] private DoorOpener _doorOpener;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the lever rotates.
