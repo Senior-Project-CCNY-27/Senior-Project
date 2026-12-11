@@ -19,16 +19,10 @@ public class Lever : MonoBehaviour
     [SerializeField] private Vector3 _openRotation = new Vector3(0, 0, 0);   // Lever rotation when open.
     private Vector3 _startLeverRotation;
 
-    [Header("Door Rotation Angles")]
-    [SerializeField] private Transform _doorRotator;
-    [SerializeField] private Vector3 _closedDoorRotation = new Vector3(0, 0, 0); // Door rotation when closed.
-    [SerializeField] private Vector3 _openDoorRotation = new Vector3(0, -90, 0);   // Door rotation when open.
-    private Vector3 _startDoorRotation;
 
     private void Awake()
     {
         _startLeverRotation = _leverRotator.localEulerAngles;
-        _startDoorRotation = _doorRotator.localEulerAngles;
     }
 
     private void Start()
@@ -62,7 +56,7 @@ public class Lever : MonoBehaviour
         if (_needPressurePlate || _isRealLever)
         {
             _doorOpener.Unlock(); 
-            AnimateDoor();
+            _doorOpener.ToggleDoor();
         }   
 
         AnimateLever();     
@@ -75,13 +69,5 @@ public class Lever : MonoBehaviour
         
         Vector3 targetEulerAngles = _isOpen ? _openRotation : _closedRotation; 
         _leverRotator.DOLocalRotate(_startLeverRotation + targetEulerAngles, _animationDuration).SetEase(_animationEase);
-    }
-
-    private void AnimateDoor()
-    {
-        _doorRotator.DOKill();
-        
-        Vector3 targetEulerAngles = _isOpen ? _openDoorRotation : _closedDoorRotation; 
-        _doorRotator.DOLocalRotate(_startDoorRotation + targetEulerAngles, _animationDuration).SetEase(_animationEase);
     }
 }

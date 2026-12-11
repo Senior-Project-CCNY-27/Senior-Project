@@ -58,9 +58,14 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
             return;
         }
 
+        ToggleDoor();
+    }
+
+    public void ToggleDoor()
+    {
         // Toggle the door between open and closed.
         _isOpen = !_isOpen;
-        
+
         AnimateDoor();
     }
 
