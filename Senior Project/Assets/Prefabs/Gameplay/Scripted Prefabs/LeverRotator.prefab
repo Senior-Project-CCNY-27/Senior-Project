@@ -190,6 +190,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lever
   _isOpen: 0
   _needPressurePlate: 0
+  _isRealLever: 0
   _pressurePlate: {fileID: 0}
   _doorOpener: {fileID: 0}
   _animationDuration: 0.5
