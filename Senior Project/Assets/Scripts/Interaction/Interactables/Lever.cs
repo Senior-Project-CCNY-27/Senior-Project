@@ -7,6 +7,7 @@ public class Lever : MonoBehaviour
     [Header("Lever Settings")]
     [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the lever starts open or closed.
     [SerializeField] private bool _needPressurePlate = false; // Determines whether the lever requires a pressure plate.
+    [SerializeField] private bool _isRealLever = false;
     [SerializeField] private PressurePlate _pressurePlate;
     [SerializeField] private DoorOpener _doorOpener;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the lever rotates.
@@ -28,12 +29,6 @@ public class Lever : MonoBehaviour
     {
         _startLeverRotation = _leverRotator.localEulerAngles;
         _startDoorRotation = _doorRotator.localEulerAngles;
-
-        // Only search the scene if you didn't drag the plate into the Inspector
-        if (_pressurePlate == null)
-        {
-            _pressurePlate = FindFirstObjectByType<PressurePlate>();
-        }
     }
 
     private void Start()
@@ -46,15 +41,12 @@ public class Lever : MonoBehaviour
         // If the lever doesnt need a pressure plate, allow anyone to interact.
         if (!_needPressurePlate)
             return true;
-        // Ensure a pressure plate was found before checking it
-        if (_pressurePlate == null)
-            return false;
 
         if (_isOpen)
             return false;
         
         // Check if Pressure plate is pressed.
-        return _pressurePlate.IsMonsterAbove || _pressurePlate.IsPlayerAbove == true;
+        return _pressurePlate.IsMonsterAbove || _pressurePlate.IsPlayerAbove == true; 
     }
 
     public void ToggleLever()
@@ -65,16 +57,15 @@ public class Lever : MonoBehaviour
             return;
         }
         
-        // Toggle the door to open.
         _isOpen = true;
         
-        if (_needPressurePlate)
+        if (_needPressurePlate || _isRealLever)
         {
-           _doorOpener.Unlock(); 
-           AnimateDoor();
-        }        
-        AnimateLever();
-        
+            _doorOpener.Unlock(); 
+            AnimateDoor();
+        }   
+
+        AnimateLever();     
     }
     
 
