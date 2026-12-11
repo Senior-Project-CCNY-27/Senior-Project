@@ -5353,6 +5353,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1847802165}
     - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: _isRealLever
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: _openDoorRotation.y
       value: 0
       objectReference: {fileID: 0}
@@ -15710,7 +15714,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879688953485119061, guid: 910b99bd6f2014a468b05adb0b2506e5, type: 3}
       propertyPath: _isLocked
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3879688953485119061, guid: 910b99bd6f2014a468b05adb0b2506e5, type: 3}
       propertyPath: _openRotation.y
@@ -21125,6 +21129,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1455346008}
     - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: _isRealLever
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: _pressurePlate
+      value: 
+      objectReference: {fileID: 1475723438}
+    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: _needPressurePlate
       value: 1
       objectReference: {fileID: 0}
@@ -25601,7 +25613,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -66.00001
+      value: -69.00001
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.y
@@ -25609,7 +25621,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 65.808105
+      value: 70.8081
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -57067,6 +57079,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8151779977920928432, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
   m_PrefabInstance: {fileID: 1475723436}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1475723438 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4171327531645217539, guid: 2e76de1c28834d749b5bf8d5b7c98c7e, type: 3}
+  m_PrefabInstance: {fileID: 1475723436}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64c1cd4e3bfe39243bcb872400f5157d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PressurePlate
 --- !u!1001 &1479281953
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -60910,6 +60933,10 @@ PrefabInstance:
       propertyPath: _doorRotator
       value: 
       objectReference: {fileID: 259862359}
+    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: _isRealLever
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator 2
@@ -78804,6 +78831,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Lever
   _isOpen: 0
   _needPressurePlate: 1
+  _isRealLever: 0
   _pressurePlate: {fileID: 835962072}
   _doorOpener: {fileID: 0}
   _animationDuration: 0.5
@@ -83527,7 +83555,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.00269
+      value: 71.00269
       objectReference: {fileID: 0}
     - target: {fileID: 8141499311858317067, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: _player
@@ -83539,7 +83567,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8658496636530623600, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.00269
+      value: 71.00269
       objectReference: {fileID: 0}
     - target: {fileID: 9200045397004394617, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
@@ -85513,7 +85541,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.00269
+      value: 71.00269
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalRotation.w
