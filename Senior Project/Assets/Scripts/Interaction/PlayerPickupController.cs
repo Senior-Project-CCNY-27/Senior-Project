@@ -76,6 +76,9 @@ public class PlayerPickupController : MonoBehaviour
 
     private void Input_DropPerformed(InputAction.CallbackContext context)
     {
+        if (IsHandEmpty)
+            return;
+
         if (context.interaction is HoldInteraction)
         {
             IsThrowing = true;
