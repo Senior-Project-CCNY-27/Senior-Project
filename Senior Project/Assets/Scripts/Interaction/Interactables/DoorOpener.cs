@@ -1,6 +1,8 @@
+using System;
 using DG.Tweening;
 using UnityEngine;
 using Sirenix.OdinInspector;
+using UnityEngine.Events;
 
 public class DoorOpener : MonoBehaviour, IInteractionValidator
 {
@@ -8,6 +10,7 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
     [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the door starts open or closed.
     [SerializeField] private bool _isLocked = false; // Determines whether the door requires a key.
     public bool IsLocked => _isLocked;
+    [SerializeField, EnableIf("_isLocked")] private Key _requiredKey;
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the door rotates.
     [SerializeField] private Ease _animationEase = Ease.Linear; // Controls how quickly the door rotates.
 
@@ -17,6 +20,8 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
     [SerializeField] private Vector3 _closedRotation = new Vector3(0, 0, 0); // Door rotation when closed.
     [SerializeField] private Vector3 _openRotation = new Vector3(0, -90, 0);   // Door rotation when open.
     private Vector3 _startRotation;
+
+    [SerializeField] private UnityEvent<bool> _onOpen = new();
 
     private void Awake()
     {
@@ -47,7 +52,7 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
             return false;
 
         // Check if the held item is a key.
-        return heldItem.TryGetComponent<Key>(out _);
+        return heldItem.TryGetComponent(out Key heldKey) && heldKey == _requiredKey;
     }
 
     public void ToggleDoor(Interactor interactor)
@@ -65,6 +70,7 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
     {
         // Toggle the door between open and closed.
         _isOpen = !_isOpen;
+        _onOpen.Invoke(_isOpen);
 
         AnimateDoor();
     }

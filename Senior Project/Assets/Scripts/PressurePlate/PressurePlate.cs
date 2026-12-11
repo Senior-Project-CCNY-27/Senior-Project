@@ -27,7 +27,7 @@ public class PressurePlate : MonoBehaviour
     
     [Header("Event")]
     [SerializeField] private UnityEvent<bool> _onPlateTriggered = new();
-    [SerializeField] private UnityEvent _onPlateFullyPressed = new();
+    [SerializeField] private UnityEvent<bool> _onPlateFullyPressed = new();
 
     private float _startYPosition;
     private Vector3 _overlapBoxCenter;
@@ -143,11 +143,12 @@ public class PressurePlate : MonoBehaviour
             float pressDistance = _boxCollider.bounds.size.y - _pressedYHeight;
             transform.DOMoveY(_startYPosition - pressDistance, _animationDuration)
                 .SetEase(_animationEase)
-                .OnComplete(() => _onPlateFullyPressed?.Invoke());
+                .OnComplete(() => _onPlateFullyPressed?.Invoke(true));
         }
         else
         {
             transform.DOMoveY(_startYPosition, _animationDuration).SetEase(_animationEase);
+            _onPlateFullyPressed?.Invoke(false);
         }
     }
 

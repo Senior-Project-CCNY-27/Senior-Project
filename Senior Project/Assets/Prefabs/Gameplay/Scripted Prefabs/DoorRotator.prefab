@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5031788464254734775}
   - component: {fileID: 3879688953485119061}
   - component: {fileID: 6218920609987836495}
+  - component: {fileID: 6713214490108195731}
   m_Layer: 6
   m_Name: Door
   m_TagString: Untagged
@@ -128,11 +129,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DoorOpener
   _isOpen: 0
   _isLocked: 1
+  _requiredKey: {fileID: 0}
   _animationDuration: 0.5
   _animationEase: 25
   _doorRotator: {fileID: 420770635663634013}
   _closedRotation: {x: 0, y: 0, z: 0}
   _openRotation: {x: 0, y: -90, z: 0}
+  _onOpen:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &6218920609987836495
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -163,6 +168,22 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!208 &6713214490108195731
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6597052188967579294}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 0
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &6660047680750730031
 GameObject:
   m_ObjectHideFlags: 0
