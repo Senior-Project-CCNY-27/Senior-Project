@@ -97858,12 +97858,12 @@ PrefabInstance:
       objectReference: {fileID: 4554190117332698802}
     - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Type
-      value: 0
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 6863415593413977766, guid: 72373efc6e2e38a4ebcbc6f2c814229c, type: 3}
+      objectReference: {fileID: 2356073477352861795, guid: d973d0d6ce8c45f498c5979a8174c2aa, type: 3}
     - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Color.b
       value: 1
