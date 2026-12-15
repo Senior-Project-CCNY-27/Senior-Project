@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (54)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -2727,6 +2731,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (25)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.975304
@@ -3171,6 +3179,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (44)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -3232,6 +3244,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3651,6 +3667,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (64)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5055,6 +5075,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (33)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.9753036
@@ -5540,6 +5564,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (21)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6495,6 +6523,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15430,6 +15462,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (47)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -16177,6 +16213,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (36)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -17310,6 +17350,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (41)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -20664,6 +20708,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.9753036
@@ -22757,6 +22805,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (66)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -22818,6 +22870,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (60)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24919,6 +24975,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -16.975304
@@ -25041,6 +25101,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -27368,6 +27432,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (45) Real
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -29202,6 +29270,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.9753036
@@ -29752,6 +29824,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (35)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -31251,6 +31327,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (65)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -32946,6 +33026,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 284344819758024485, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+      propertyPath: serializationData.Prefab
+      value: 
+      objectReference: {fileID: 284344819758024485, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
     - target: {fileID: 810000000000000002, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: serializationData.Prefab
       value: 
@@ -33058,6 +33142,10 @@ PrefabInstance:
       propertyPath: serializationData.Prefab
       value: 
       objectReference: {fileID: 810000000000000262, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+    - target: {fileID: 971599694398258174, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+      propertyPath: serializationData.Prefab
+      value: 
+      objectReference: {fileID: 971599694398258174, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
     - target: {fileID: 5118755737595468301, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: <PlayerTransform>k__BackingField
       value: 
@@ -33076,7 +33164,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -69.00001
+      value: -46.000008
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.y
@@ -33084,7 +33172,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 70.8081
+      value: 66.8081
       objectReference: {fileID: 0}
     - target: {fileID: 5947050458185536802, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -33141,6 +33229,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (29)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -33904,6 +33996,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.02469635
@@ -34665,6 +34761,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (19)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -36584,6 +36684,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (42)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -37372,6 +37476,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (67)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38506,6 +38614,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (13)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.975304
@@ -39623,6 +39735,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (46)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -42461,6 +42577,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (26)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -11.975304
@@ -42500,6 +42620,10 @@ PrefabInstance:
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5151445097791152861, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -43757,6 +43881,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (32)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -45854,6 +45982,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (59)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -46272,6 +46404,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (48)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -46511,6 +46647,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (30)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -47031,6 +47171,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (49)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -50353,6 +50497,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -50607,6 +50755,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (63)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -51026,6 +51178,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (61)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -52464,6 +52620,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.9753036
@@ -52882,6 +53042,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -53726,6 +53890,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.02469635
@@ -53980,6 +54148,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (43)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -55471,6 +55643,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.02469635
@@ -56067,6 +56243,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -58956,6 +59136,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (22)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.975304
@@ -61823,6 +62007,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (53)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -61884,6 +62072,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (20)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -66476,6 +66668,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.9753036
@@ -67678,6 +67874,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (12)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -72839,6 +73039,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.9753036
@@ -73258,6 +73462,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -74365,6 +74573,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (52)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -74426,6 +74638,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -75189,6 +75405,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.975304
@@ -75250,6 +75470,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (56)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -75670,6 +75894,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (69)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -75731,6 +75959,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (40)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -76328,6 +76560,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (55)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -78161,6 +78397,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (58)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -79219,6 +79459,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (28)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.975304
@@ -79280,6 +79524,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -83434,6 +83682,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (7)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.97530365
@@ -86949,6 +87201,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (68)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -88275,6 +88531,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -89409,6 +89669,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.97530365
@@ -89842,6 +90106,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (50)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -19.9
@@ -89904,6 +90172,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (15)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.975304
@@ -89965,6 +90237,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (18)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -90398,6 +90674,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -91756,91 +92036,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 84539527}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &2036751890
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 11400000, guid: 9a9e1b5a40d8c534abec885ba5f2adcc, type: 2}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: FireEvent
-      objectReference: {fileID: 0}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: BoolScriptableEvent, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 1096611208399159325, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: _onToggled.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_Name
-      value: LeverRotator
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -48.145
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.0969834
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 61.081165
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.9659258
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.2588191
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
 --- !u!1 &2039608896
 GameObject:
   m_ObjectHideFlags: 0
@@ -93526,6 +93721,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (62)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.9
@@ -94761,6 +94960,10 @@ PrefabInstance:
     - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_Name
       value: LeverRotator (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
@@ -96912,6 +97115,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LeverRotator (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 2966025549757564258, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4963798338612915566, guid: 842450b4b1dba47f58a14e5389901e29, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.9753036
@@ -97681,7 +97888,7 @@ PrefabInstance:
       objectReference: {fileID: 30852380}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -93.99731
+      value: -54.997307
       objectReference: {fileID: 0}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
@@ -97709,7 +97916,7 @@ PrefabInstance:
       objectReference: {fileID: 1120643419}
     - target: {fileID: 8658496636530623600, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -93.99731
+      value: -54.997307
       objectReference: {fileID: 0}
     - target: {fileID: 8658496636530623600, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
@@ -99679,7 +99886,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -93.99731
+      value: -54.997307
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.y
@@ -99770,6 +99977,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00752629508b243abad696ae53e72390, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
+--- !u!1001 &6624700675526169632
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -48.02051
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.099204
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 61.139
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0000017961119
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0000023407304
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.60876286
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.7933523
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -105
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -180.001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0.0010070801
+      objectReference: {fileID: 0}
+    - target: {fileID: 1799060544067146274, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      propertyPath: m_Name
+      value: Lever_Bar_SSP_(CC)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -99801,7 +100065,7 @@ SceneRoots:
   - {fileID: 392029594}
   - {fileID: 238238545}
   - {fileID: 1777793672}
-  - {fileID: 2036751890}
   - {fileID: 1040248824}
   - {fileID: 1240708906}
   - {fileID: 2053724981}
+  - {fileID: 6624700675526169632}
