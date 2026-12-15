@@ -55,7 +55,6 @@ namespace MonsterStates
 
         private protected override void OnTick()
         {
-            HandleTargetPickedUp();
             CheckIfTargetInRange();
 
             _monster.SetDestination(TargetTransform.position);
@@ -74,12 +73,8 @@ namespace MonsterStates
 
             if (_isTargetInAttackRange)
             {
-                // Ignore food in player's hands
                 if (TargetTransform.TryGetComponent(out Pickup pickupComponent) && pickupComponent.IsPickedUp)
-                {
-                    _isTargetInAttackRange = false;
-                    return null;
-                }
+                    return _onTargetReachedState;
                 
                 if (TargetTransform.gameObject.CompareTag("Food"))
                 {
@@ -132,13 +127,6 @@ namespace MonsterStates
                     break;
                 }
             }
-        }
-
-        private void HandleTargetPickedUp()
-        {
-            // If player picks up the food, switch target to player
-            if (TargetTransform.TryGetComponent(out Pickup pickup) && pickup.IsPickedUp)
-                TargetTransform = pickup.PickupController.transform;
         }
     }
 }
