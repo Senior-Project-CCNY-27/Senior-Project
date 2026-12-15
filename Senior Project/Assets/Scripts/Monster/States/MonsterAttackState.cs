@@ -75,16 +75,31 @@ namespace MonsterStates
             HashSet<Health> damagedHealths = new HashSet<Health>();
             foreach (Collider mouthCollision in mouthCollisions)
             {
-                Health health = mouthCollision.GetComponentInParent<Health>();
-                if(health == null)
-                    continue;
-
-                if (damagedHealths.Contains(health))
-                    continue;
-                
-                damagedHealths.Add(health);
-                health.TakeDamage(_damage);
+                HandleHealthCollisions(mouthCollision, damagedHealths);
+                HandleDestructibleCollisions(mouthCollision);
             }
+        }
+
+        private void HandleHealthCollisions(Collider collision, HashSet<Health> damagedHealths)
+        {
+            Health health = collision.GetComponentInParent<Health>();
+            if(health == null)
+                return;
+
+            if (damagedHealths.Contains(health))
+                return;
+                
+            damagedHealths.Add(health);
+            health.TakeDamage(_damage);
+        }
+        
+        private void HandleDestructibleCollisions(Collider collision)
+        {
+            Destructible destructible = collision.GetComponent<Destructible>();
+            if(destructible == null)
+                return;
+
+            destructible.TryDestroy(collision.ClosestPoint(_mouthHitboxTransform.position));
         }
         
         private void OnDrawGizmos()
