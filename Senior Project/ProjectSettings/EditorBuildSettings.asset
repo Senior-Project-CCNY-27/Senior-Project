@@ -6,11 +6,11 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/DevScenes/UI-UX/MainMenu.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/DevScenes/UI-UX/MainMenuUpdated.unity
+    guid: d7a4526c55f9bd04cac365aa42327c90
   - enabled: 1
-    path: Assets/Scenes/DevScenes/Level Placeholders/LV 1 V2.unity
-    guid: 4290e85b5c289d44091d0de0f4839ea3
+    path: Assets/Scenes/DevScenes/Level Placeholders/Lvl 1.unity
+    guid: a14abb51312986f42a9aa512122cb904
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4eddbfe25f55da94bb93b8163fa6f172, type: 3}
   m_UseUCBPForAssetBundles: 0
