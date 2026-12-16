@@ -6,7 +6,7 @@ using UnityEngine.Events;
 public class Lever : MonoBehaviour
 {
     [Header("Lever Settings")]
-    [SerializeField, ReadOnly] private bool _isOpen = false;   // Determines whether the lever starts open or closed.
+    [SerializeField, ReadOnly] public bool _isOpen = false;   // Determines whether the lever starts open or closed.
     [SerializeField] private bool _isRealLever = false; // Determines if the lever is real or not 
     [SerializeField] private float _animationDuration = 0.5f; // Controls how quickly the lever rotates.
     [SerializeField] private Ease _animationEase = Ease.Linear; // Controls how quickly the lever rotates.

@@ -10,7 +10,7 @@ public class ParticleTrigger : MonoBehaviour
     // Call this method whenever you want the effect to start
     private void Update()
     {
-        if (_lever != null && _lever.CanInteract())
+        if (_lever != null && _lever._isOpen)
         {
             if (!_effectParticles.isPlaying)
             {

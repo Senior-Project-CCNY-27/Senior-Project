@@ -5316,7 +5316,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1422113445682825368, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1066050013}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6539877275751806063, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1372007916}
   m_SourcePrefab: {fileID: 100100000, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
 --- !u!4 &96517934 stripped
 Transform:
@@ -48624,7 +48627,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1066050013
 Transform:
   m_ObjectHideFlags: 0
@@ -68299,6 +68302,36 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1372007914 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6539877275751806063, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+  m_PrefabInstance: {fileID: 96517933}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1372007916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372007914}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd48e38a3e91e4245b40ef374aa388e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParticleTrigger
+  _effectParticles: {fileID: 1066050015}
+  _lever: {fileID: 1372007917}
+--- !u!114 &1372007917 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3165597785226303642, guid: 3c62f3d69c06b4544aa443126df3e9a1, type: 3}
+  m_PrefabInstance: {fileID: 96517933}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1372007914}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8af6799c2c7554a64bfb46a3e9954701, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lever
 --- !u!1001 &1393305701
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -101091,11 +101124,11 @@ PrefabInstance:
       objectReference: {fileID: 30852380}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -91.99731
+      value: -92.99731
       objectReference: {fileID: 0}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.000046
+      value: 70.000046
       objectReference: {fileID: 0}
     - target: {fileID: 5454169004721832232, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalRotation.w
@@ -101119,11 +101152,11 @@ PrefabInstance:
       objectReference: {fileID: 1120643419}
     - target: {fileID: 8658496636530623600, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -91.99731
+      value: -92.99731
       objectReference: {fileID: 0}
     - target: {fileID: 8658496636530623600, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.000046
+      value: 70.000046
       objectReference: {fileID: 0}
     - target: {fileID: 9200045397004394617, guid: ab168c3094734c243995d797eb6420ab, type: 3}
       propertyPath: m_LocalPosition.x
@@ -103133,7 +103166,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -91.99731
+      value: -92.99731
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.y
@@ -103141,7 +103174,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 72.000046
+      value: 70.000046
       objectReference: {fileID: 0}
     - target: {fileID: 6248889060958525270, guid: a936ab00389c6254d83469d338796764, type: 3}
       propertyPath: m_LocalRotation.w
