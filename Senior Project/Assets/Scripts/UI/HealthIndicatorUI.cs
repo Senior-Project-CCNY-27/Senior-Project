@@ -1,12 +1,9 @@
-using Sirenix.OdinInspector;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class HealthIndicatorUI : MonoBehaviour
 {
-    [SerializeField, Required] private Image _hpFull;
-    [SerializeField, Required] private Image _hpNotFull;
-
+    private Animator _animator;
     private PlayerController _player;
     private Health _playerHealth;
     
@@ -14,19 +11,12 @@ public class HealthIndicatorUI : MonoBehaviour
     {
         _player =  FindFirstObjectByType<PlayerController>();
         _playerHealth = _player.GetComponent<Health>();
+        _animator = GetComponent<Animator>();
+        _playerHealth.OnDamageTaken.AddListener(OnPlayerTakeDamage);
     }
 
-    private void Update()
+    private void OnPlayerTakeDamage(int health)
     {
-        if (_playerHealth.CurrentHealth < _playerHealth.MaxHealth)
-        {
-            _hpFull.enabled = false;
-            _hpNotFull.enabled = true;
-        }
-        else
-        {
-            _hpFull.enabled = true;
-            _hpNotFull.enabled = false;
-        }
+        _animator.SetTrigger("TakeDamage");
     }
 }

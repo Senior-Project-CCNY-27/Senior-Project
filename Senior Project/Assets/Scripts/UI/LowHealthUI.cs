@@ -10,7 +10,8 @@ public class LowHealthUI : MonoBehaviour
     [SerializeField] float _fadeSpeed = 5f;
     [SerializeField] float _pulseSpeed = 3f;
     [SerializeField] private FloatRange _alphaRange = new FloatRange(0.5f, 0.9f); 
-
+    
+    private Animator _animator;
     int currentHP;
 
     void OnEnable()  => _health.OnHealthChanged.AddListener(HandleHealthChanged);
@@ -19,11 +20,13 @@ public class LowHealthUI : MonoBehaviour
     void Start()
     {
         currentHP = _health.CurrentHealth; 
+        _animator = GetComponent<Animator>();
     }
 
     void HandleHealthChanged(int prev, int curr)
     {
         currentHP = curr;
+        _animator.SetTrigger("TakeDamage");
     }
 
     void Update()

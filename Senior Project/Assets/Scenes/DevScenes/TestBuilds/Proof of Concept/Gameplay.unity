@@ -4624,6 +4624,33 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 292314959}
   m_Mesh: {fileID: 824744721}
+--- !u!1 &301486194 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6469167366893648936, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+  m_PrefabInstance: {fileID: 1968089986439500024}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &301486196
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 301486194}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f90164edce294644685324b6ad5fd988, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!43 &305243390
 Mesh:
   m_ObjectHideFlags: 0
@@ -31484,6 +31511,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1137608839880497177, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1212694601699952407, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -31536,6 +31567,14 @@ PrefabInstance:
       propertyPath: _playerController
       value: 
       objectReference: {fileID: 1120643419}
+    - target: {fileID: 3710274708577592918, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -853
+      objectReference: {fileID: 0}
+    - target: {fileID: 3710274708577592918, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 297
+      objectReference: {fileID: 0}
     - target: {fileID: 3987579043927796661, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -31560,10 +31599,6 @@ PrefabInstance:
       propertyPath: _playerHealth
       value: 
       objectReference: {fileID: 4554190117332698802}
-    - target: {fileID: 7106216133174828749, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 2356073477352861795, guid: d973d0d6ce8c45f498c5979a8174c2aa, type: 3}
     - target: {fileID: 7660527778741852620, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -31648,6 +31683,18 @@ PrefabInstance:
       propertyPath: _monster
       value: 
       objectReference: {fileID: 776801765}
+    - target: {fileID: 8144874129997802070, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8144874129997802070, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8149425934807752042, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: d7e7e194d8797864791c42c0c261fcfc, type: 2}
     - target: {fileID: 8151661785837982567, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
       propertyPath: m_Name
       value: HUDCanvas
@@ -31663,7 +31710,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6469167366893648936, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 301486196}
   m_SourcePrefab: {fileID: 100100000, guid: 636a3b43577a2624390e7d9bec50a98a, type: 3}
 --- !u!1001 &4554190117332698801
 PrefabInstance:
