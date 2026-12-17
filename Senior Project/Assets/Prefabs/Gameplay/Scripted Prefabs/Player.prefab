@@ -209,7 +209,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9365701e7e814cd7a66cbb75ff7697d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProximityInteractablesDetector
-  _detectionOriginTransform: {fileID: 6248889060958525270}
+  _detectionOriginTransform: {fileID: 4501214515535917409}
   _nonBlockingColliders:
   - {fileID: 5772216465307282984}
   _detectionRange: 5
