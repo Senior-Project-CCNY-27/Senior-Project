@@ -15,6 +15,10 @@ public class Pickup : MonoBehaviour, IInteractionValidator
 
     public bool IsPickedUp { get; private set; } = false;
 
+    [field: Header("Display")]
+    [field: SerializeField] public Sprite HeldSprite { get; private set; }
+    [field: SerializeField] public Sprite ChargeSprite { get; private set; }
+    
     [field: Header("Use")]
     [field: SerializeField] public bool Usable { get; private set; } = false;
     [field: SerializeField, ShowIf("Usable")] public UnityEvent<PlayerPickupController> OnUse { get; private set; } = new();
@@ -75,6 +79,8 @@ public class Pickup : MonoBehaviour, IInteractionValidator
 
         IsPickedUp = true;
         
+        SetRendererVisibility(false);
+        
         return true;
     }
 
@@ -91,6 +97,8 @@ public class Pickup : MonoBehaviour, IInteractionValidator
 
         IsPickedUp = false;
 
+        SetRendererVisibility(true);
+        
         return true;
     }
 
@@ -115,5 +123,14 @@ public class Pickup : MonoBehaviour, IInteractionValidator
         }
 
         return true;
+    }
+    
+    private void SetRendererVisibility(bool visible)
+    {
+        Renderer[] renderers = GetComponentsInChildren<Renderer>(true);
+        foreach (Renderer r in renderers)
+        {
+            r.enabled = visible;
+        }
     }
 }

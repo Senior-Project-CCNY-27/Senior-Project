@@ -126,6 +126,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78cc2565f34e4927b672cda8cf15246f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Pickup
+  <HeldSprite>k__BackingField: {fileID: -6080268351631794845, guid: 8a889bc8bda31e14d8d1b8a094faf6f8, type: 3}
+  <ChargeSprite>k__BackingField: {fileID: 3221983776672039033, guid: c76e610637217104b8b421d8195185fa, type: 3}
   <Usable>k__BackingField: 0
   <OnUse>k__BackingField:
     m_PersistentCalls:
