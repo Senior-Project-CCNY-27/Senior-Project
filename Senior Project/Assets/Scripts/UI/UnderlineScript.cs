@@ -14,12 +14,16 @@ public class UnderlineScript : MonoBehaviour
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (buttonText != null)
+        {
             buttonText.fontStyle |= FontStyles.Underline;
+        }
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
         if (buttonText != null)
+        {
             buttonText.fontStyle &= ~FontStyles.Underline;
+        }
     }
 }
