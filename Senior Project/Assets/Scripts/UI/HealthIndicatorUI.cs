@@ -8,7 +8,7 @@ public class HealthIndicatorUI : MonoBehaviour
     private PlayerController _player;
     private Health _playerHealth;
     
-    private void Start()
+    private void Awake()
     {
         _player =  FindFirstObjectByType<PlayerController>();
         _playerHealth = _player.GetComponent<Health>();
