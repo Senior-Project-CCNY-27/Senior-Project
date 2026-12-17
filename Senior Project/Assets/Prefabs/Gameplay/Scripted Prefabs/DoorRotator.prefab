@@ -114,8 +114,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.3333334, z: 1}
+  m_Center: {x: 0, y: 0.16666667, z: 0}
 --- !u!114 &3879688953485119061
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -231,7 +231,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Tsitski.ProBuilderTools::Tsitski.ProBuilderTools.TsitskiProBuilderCutter
   stats: {fileID: 0}
-  shape: 0
+  shape: 2
   cornerRadius:
     topLeft: 0
     topRight: 0
@@ -244,11 +244,15 @@ MonoBehaviour:
   explosionMinorSpikes: 3
   explosionJaggedness: 0.6
   polygonPoints:
-  - {x: -0.5, y: -0.5}
+  - {x: -0.39082804, y: -0.5}
   - {x: 0.5, y: -0.5}
-  - {x: 0.5, y: 0.5}
+  - {x: 0.4781663, y: 0.4232351}
   - {x: -0.5, y: 0.5}
-  polygonRadii: []
+  polygonRadii:
+  - 0
+  - 0
+  - 0
+  - 0
   pathPoints:
   - {x: 0, y: 0, z: 0}
   - {x: 0, y: 0, z: 2}
@@ -257,8 +261,8 @@ MonoBehaviour:
   pathWidth: 1
   pathHeight: 2
   shapeMesh: {fileID: 0}
-  center: {x: -1, y: 1.5, z: 0}
-  size: {x: 2, y: 3, z: 2}
+  center: {x: -1.1225511, y: 2.1497843, z: 0}
+  size: {x: 2.2451022, y: 4.2995687, z: 2}
   cutMode: 0
   cutThroughParent: 1
   ignorePrefabMeshes: 0

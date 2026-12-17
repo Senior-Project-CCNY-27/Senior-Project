@@ -64,12 +64,12 @@ namespace MonsterStates
 
         private void TryDamageTarget()
         {
-            CustomDebug.InstantiateTemporarySphere(
+            /*CustomDebug.InstantiateTemporarySphere(
                 _mouthHitboxTransform.position,
                 _attackRadius,
                 1f,
                 Color.red.WithA(0.5f)
-                );
+                );*/
             
             Collider[] mouthCollisions = Physics.OverlapSphere(_mouthHitboxTransform.position, _attackRadius);
             HashSet<Health> damagedHealths = new HashSet<Health>();
