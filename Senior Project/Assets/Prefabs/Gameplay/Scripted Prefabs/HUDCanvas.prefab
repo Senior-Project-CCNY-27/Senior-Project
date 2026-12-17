@@ -1948,11 +1948,11 @@ RectTransform:
   - {fileID: 901006516878932789}
   - {fileID: 5578975649071309177}
   - {fileID: 7310456380090248406}
-  - {fileID: 2225898510199700986}
   - {fileID: 5931136206196496440}
   - {fileID: 6376889246069018703}
   - {fileID: 3710274708577592918}
   - {fileID: 2685077048743188884}
+  - {fileID: 2225898510199700986}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
