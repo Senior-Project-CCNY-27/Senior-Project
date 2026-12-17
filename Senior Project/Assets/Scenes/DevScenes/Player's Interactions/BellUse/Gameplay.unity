@@ -395,21 +395,9 @@ MonoBehaviour:
   OnBellTrigger:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2099322366}
-        m_TargetAssemblyTypeName: MonsterStateActions, Assembly-CSharp
-        m_MethodName: Feed
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 2036433104}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 35954167}
-        m_TargetAssemblyTypeName: Bell, Assembly-CSharp
-        m_MethodName: TestFunc
+      - m_Target: {fileID: 2099322377}
+        m_TargetAssemblyTypeName: MonsterBellListener, Assembly-CSharp
+        m_MethodName: OnBellHeard
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -11455,14 +11443,17 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5674973594923332841, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+      insertIndex: 8
+      addedObject: {fileID: 2099322377}
   m_SourcePrefab: {fileID: 100100000, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
 --- !u!114 &776801765 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5118755737595468301, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
   m_PrefabInstance: {fileID: 776801764}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1653954084}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fea929e0a5e849bcba4eea99c08d9d17, type: 3}
@@ -15856,7 +15847,7 @@ PrefabInstance:
       objectReference: {fileID: 1233243431}
     - target: {fileID: 2283171628779543812, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_VersionIndex
-      value: 578
+      value: 581
       objectReference: {fileID: 0}
     - target: {fileID: 2902847829937923778, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_Mesh
@@ -20526,7 +20517,7 @@ PrefabInstance:
       objectReference: {fileID: 271312311}
     - target: {fileID: 2283171628779543812, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_VersionIndex
-      value: 578
+      value: 581
       objectReference: {fileID: 0}
     - target: {fileID: 2902847829937923778, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_Mesh
@@ -25000,6 +24991,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1522529219}
   m_CullTransparentMesh: 1
+--- !u!114 &1524272840 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 810000000000000002, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+  m_PrefabInstance: {fileID: 776801764}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45011bbac1de4299a851e93bb93ddb9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterStates.MonsterCalmSuperState
 --- !u!1 &1535384062
 GameObject:
   m_ObjectHideFlags: 0
@@ -27122,6 +27124,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1652039852}
   m_CullTransparentMesh: 1
+--- !u!1 &1653954084 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5674973594923332841, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+  m_PrefabInstance: {fileID: 776801764}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1675450191
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30916,11 +30923,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!1 &2036433104 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1211361304689800223, guid: ff550939e1b3ce347b22fb706096c83e, type: 3}
-  m_PrefabInstance: {fileID: 976596843}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2049432055
 GameObject:
   m_ObjectHideFlags: 0
@@ -31830,17 +31832,31 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2084396249}
   m_Mesh: {fileID: 2066095894}
---- !u!114 &2099322366 stripped
+--- !u!114 &2099322369 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 810000000000000242, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
+  m_CorrespondingSourceObject: {fileID: 810000000000000202, guid: f0169a08a577f4a4aa5bca2f549e11b4, type: 3}
   m_PrefabInstance: {fileID: 776801764}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1653954084}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 15a58cfd62254adfa24f4d12fae67ccb, type: 3}
+  m_Script: {fileID: 11500000, guid: b82804945ec142a6a7b47ffcb7c21015, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MonsterStateActions
+  m_EditorClassIdentifier: Assembly-CSharp::StateMachine
+--- !u!114 &2099322377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1653954084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70acfbeda51210f4ca44820366563a51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterBellListener
+  _MonsterStateMachine: {fileID: 2099322369}
+  _CalmSuperState: {fileID: 1524272840}
 --- !u!1 &2106900369
 GameObject:
   m_ObjectHideFlags: 0
@@ -32579,7 +32595,7 @@ PrefabInstance:
       objectReference: {fileID: 1848765933}
     - target: {fileID: 2283171628779543812, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_VersionIndex
-      value: 578
+      value: 581
       objectReference: {fileID: 0}
     - target: {fileID: 2902847829937923778, guid: 5084c501c4091694d9e87267695a7798, type: 3}
       propertyPath: m_Mesh
@@ -32889,7 +32905,7 @@ PrefabInstance:
       objectReference: {fileID: 664354430}
     - target: {fileID: 5874337888907955065, guid: 4dea2f05a46a9a2488477f5b1ad5d125, type: 3}
       propertyPath: m_VersionIndex
-      value: 1378
+      value: 1381
       objectReference: {fileID: 0}
     - target: {fileID: 8673190657689659739, guid: 4dea2f05a46a9a2488477f5b1ad5d125, type: 3}
       propertyPath: _fragmentsHolder
