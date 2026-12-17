@@ -2,20 +2,24 @@ using System;
 using Animancer;
 using MonsterStates;
 using Sirenix.OdinInspector;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Events;
 public class Bell : MonoBehaviour
 {
     public UnityEngine.Events.UnityEvent OnBellTrigger;
     bool _canRing = true;
-    public void OnTriggerEnter(Collider other)
+    
+
+    public void OnTriggerEnter(Collider TargetHit)
     {
-        //I made this check whether the player controller exists but I wonder if 
-        //even the bear can trigger the bell by hitting it or something, seems funny.
-        if(other.GetComponent<PlayerController>())
+        
+        if(TargetHit.GetComponent<PlayerController>())
         {
             OnBellTrigger.Invoke();
+            //Debug.Log("Bell");
         }
+        //Debug.Log(TargetHit.GetComponent<PlayerController>());
         
     }
 
