@@ -76,7 +76,7 @@ namespace MonsterStates
                 if (TargetTransform.TryGetComponent(out Pickup pickupComponent) && pickupComponent.IsPickedUp)
                     return _onTargetReachedState;
                 
-                if (TargetTransform.gameObject.CompareTag("Food"))
+                if (TargetTransform.gameObject.CompareTag("Food") && !_monster.IsPositionBlockedByWall(TargetTransform.position))
                 {
                     _stateActions.Feed(TargetTransform.gameObject);
                     return null;
