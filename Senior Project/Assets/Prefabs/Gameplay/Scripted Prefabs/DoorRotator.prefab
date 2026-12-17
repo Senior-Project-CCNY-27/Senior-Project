@@ -267,7 +267,7 @@ MonoBehaviour:
   cutThroughParent: 1
   ignorePrefabMeshes: 0
   createMesh: 1
-  facesOn: 0
+  facesOn: 2
   generateFaces:
     x: 1
     y: 1
