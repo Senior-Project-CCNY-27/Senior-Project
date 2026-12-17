@@ -72,6 +72,12 @@ public class DoorOpener : MonoBehaviour, IInteractionValidator
         _isOpen = !_isOpen;
         _onOpen.Invoke(_isOpen);
 
+        if (_isOpen)
+        {
+            if(_requiredKey != null)
+                Destroy(_requiredKey.gameObject);
+        }
+
         AnimateDoor();
     }
 
